@@ -38,7 +38,7 @@ It helps travelers organize trips, itineraries, places, packing lists, expenses,
 
 - 🎒 **Packing Checklist**
   - Add packing items
-  - Organize by category
+  - Organize items by category
   - Mark items as packed
   - Track packing progress
 
@@ -79,43 +79,71 @@ TravelMate/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
-Run Locally
-Clone the repository:
+```
+
+## ▶️ Run Locally
+
+### 1. Clone the repository
+
+```bash
 git clone https://github.com/kuruvaakhila27-source/TravelMate.git
-Go into the project folder:
+```
+
+### 2. Open the project folder
+
+```bash
 cd TravelMate
-Create a virtual environment:
+```
+
+### 3. Create a virtual environment
+
+```bash
 python -m venv venv
-Activate it on Windows:
+```
+
+### 4. Activate the virtual environment on Windows
+
+```powershell
 venv\Scripts\activate
-Install dependencies:
+```
+
+### 5. Install dependencies
+
+```bash
 pip install -r requirements.txt
-Run the application:
+```
+
+### 6. Run the application
+
+```bash
 streamlit run app.py
-🎯 Purpose
+```
+
+## 🎯 Purpose
+
 TravelMate was created to provide a simple and organized way to manage important parts of a trip from a single application.
-👩‍💻 Built With
-Built with Python and Streamlit as a practical full-stack style project combining UI, database management, data visualization, file handling, and interactive travel planning.
-📌 Future Improvements
+
+## 👩‍💻 Built With
+
+Built with Python and Streamlit as a practical project combining UI, database management, data visualization, file handling, and interactive travel planning.
+
+## 📌 Future Improvements
+
 - 🌦️ Live weather information
 - ✈️ Flight information
 - 🏨 Hotel search
 - 🤖 Smart travel suggestions
 - 📱 Improved mobile experience
 - 🌍 Multi-destination trip planning
-⭐ If you find TravelMate useful, consider giving the repository a star!
 
-### Step 3 — Save
+## ⭐ Support
 
-`Ctrl + S`
+If you find TravelMate useful, consider giving the repository a star!
 
-### Step 4 — Terminal
+---
 
-Nee VS Code terminal lo:
-
-```powershell
+**Made with ❤️ using Python and Streamlit**
+Terminal:
 git add README.md
-Then:
 git commit -m "Add TravelMate README"
-Then:
 git push
