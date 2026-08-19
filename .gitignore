@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+travelmate.db
+travel_documents/
+.env
