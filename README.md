@@ -143,7 +143,6 @@ If you find TravelMate useful, consider giving the repository a star!
 ---
 
 **Made with ❤️ using Python and Streamlit**
-Terminal:
 git add README.md
 git commit -m "Add TravelMate README"
 git push
